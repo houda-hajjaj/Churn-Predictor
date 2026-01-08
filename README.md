@@ -38,5 +38,5 @@ Ce projet vise à prédire si un utilisateur de l'application **Waze** va **chur
 
 ### 1. Cloner le dépôt
 ```bash
-git clone https://github.com/abdelfatah-chaib/ChurnPredector.git
+git clone https://github.com/houda-hajjaj/Churn-Predictor.git
 cd ChurnPredector
